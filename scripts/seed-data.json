@@ -1,0 +1,109 @@
+{
+  "farms": [
+    { "id": "farm-01", "name": "Green Valley Orchards", "region": "Central Valley", "country": "USA" },
+    { "id": "farm-02", "name": "Sunridge Dairy Co-op", "region": "Wisconsin", "country": "USA" },
+    { "id": "farm-03", "name": "Blue Hills Wheat Farm", "region": "Kansas", "country": "USA" },
+    { "id": "farm-04", "name": "Coastal Greens Farm", "region": "Salinas Valley", "country": "USA" },
+    { "id": "farm-05", "name": "Tabla Verde Cacao Estate", "region": "Bahia", "country": "Brazil" },
+    { "id": "farm-06", "name": "Highland Berry Growers", "region": "Perthshire", "country": "UK" },
+    { "id": "farm-07", "name": "Riverside Poultry Ranch", "region": "Iowa", "country": "USA" },
+    { "id": "farm-08", "name": "Golden Grove Almonds", "region": "Central Valley", "country": "USA" }
+  ],
+  "ingredients": [
+    { "id": "ing-01", "name": "Apples", "category": "Fruit" },
+    { "id": "ing-02", "name": "Whole Milk", "category": "Dairy" },
+    { "id": "ing-03", "name": "Wheat Flour", "category": "Grain" },
+    { "id": "ing-04", "name": "Spinach", "category": "Vegetable" },
+    { "id": "ing-05", "name": "Cacao Beans", "category": "Cocoa" },
+    { "id": "ing-06", "name": "Strawberries", "category": "Fruit" },
+    { "id": "ing-07", "name": "Eggs", "category": "Poultry" },
+    { "id": "ing-08", "name": "Almonds", "category": "Nut" },
+    { "id": "ing-09", "name": "Butter", "category": "Dairy" }
+  ],
+  "suppliers": [
+    { "id": "sup-01", "name": "Pacific Foods Processing", "location": "Fresno, CA" },
+    { "id": "sup-02", "name": "Heartland Milling Co.", "location": "Wichita, KS" },
+    { "id": "sup-03", "name": "Dairyline Ingredients", "location": "Madison, WI" },
+    { "id": "sup-04", "name": "Fresh & Clean Produce Co.", "location": "Salinas, CA" },
+    { "id": "sup-05", "name": "Global Confectionery Supply", "location": "Miami, FL" },
+    { "id": "sup-06", "name": "Prairie Protein Processing", "location": "Des Moines, IA" }
+  ],
+  "products": [
+    { "id": "prod-01", "name": "Orchard Fresh Apple Sauce", "sku": "OFA-100", "category": "Snacks" },
+    { "id": "prod-02", "name": "Sunrise Whole Milk Yogurt", "sku": "SWY-220", "category": "Dairy" },
+    { "id": "prod-03", "name": "Homestyle Wheat Bread", "sku": "HWB-310", "category": "Bakery" },
+    { "id": "prod-04", "name": "Green Fields Spinach Wrap", "sku": "GFS-140", "category": "Prepared Foods" },
+    { "id": "prod-05", "name": "Decadence Dark Chocolate Bar", "sku": "DDC-500", "category": "Confectionery" },
+    { "id": "prod-06", "name": "Strawberry Shortcake Cups", "sku": "SSC-410", "category": "Desserts" },
+    { "id": "prod-07", "name": "Farmhouse Egg Noodles", "sku": "FEN-260", "category": "Pasta" },
+    { "id": "prod-08", "name": "Golden Almond Butter Cookies", "sku": "GAB-330", "category": "Bakery" },
+    { "id": "prod-09", "name": "Classic Buttermilk Pancake Mix", "sku": "CBP-190", "category": "Breakfast" }
+  ],
+  "retailers": [
+    { "id": "ret-01", "name": "Meadow Market", "region": "West Coast" },
+    { "id": "ret-02", "name": "Corner Grocer Co-op", "region": "Midwest" },
+    { "id": "ret-03", "name": "FreshMart Superstores", "region": "National" },
+    { "id": "ret-04", "name": "Willow Lane Grocers", "region": "Northeast" },
+    { "id": "ret-05", "name": "Pantry & Provisions", "region": "South" }
+  ],
+  "harvests": [
+    { "farmId": "farm-01", "ingredientId": "ing-01", "season": "Fall 2025" },
+    { "farmId": "farm-02", "ingredientId": "ing-02", "season": "Year-round" },
+    { "farmId": "farm-02", "ingredientId": "ing-09", "season": "Year-round" },
+    { "farmId": "farm-03", "ingredientId": "ing-03", "season": "Summer 2025" },
+    { "farmId": "farm-04", "ingredientId": "ing-04", "season": "Spring 2025" },
+    { "farmId": "farm-05", "ingredientId": "ing-05", "season": "Fall 2025" },
+    { "farmId": "farm-06", "ingredientId": "ing-06", "season": "Summer 2025" },
+    { "farmId": "farm-07", "ingredientId": "ing-07", "season": "Year-round" },
+    { "farmId": "farm-08", "ingredientId": "ing-08", "season": "Fall 2025" }
+  ],
+  "processedBy": [
+    { "ingredientId": "ing-01", "supplierId": "sup-01", "lot": "LOT-A1042" },
+    { "ingredientId": "ing-02", "supplierId": "sup-03", "lot": "LOT-D2091" },
+    { "ingredientId": "ing-09", "supplierId": "sup-03", "lot": "LOT-D2093" },
+    { "ingredientId": "ing-03", "supplierId": "sup-02", "lot": "LOT-W3087" },
+    { "ingredientId": "ing-04", "supplierId": "sup-04", "lot": "LOT-P4021" },
+    { "ingredientId": "ing-05", "supplierId": "sup-05", "lot": "LOT-C5010" },
+    { "ingredientId": "ing-06", "supplierId": "sup-04", "lot": "LOT-P4022" },
+    { "ingredientId": "ing-07", "supplierId": "sup-06", "lot": "LOT-E6055" },
+    { "ingredientId": "ing-08", "supplierId": "sup-01", "lot": "LOT-A1043" }
+  ],
+  "suppliesIngredientTo": [
+    { "supplierId": "sup-01", "productId": "prod-01", "date": "2026-01-12" },
+    { "supplierId": "sup-03", "productId": "prod-02", "date": "2026-01-15" },
+    { "supplierId": "sup-02", "productId": "prod-03", "date": "2026-01-10" },
+    { "supplierId": "sup-03", "productId": "prod-03", "date": "2026-01-10" },
+    { "supplierId": "sup-04", "productId": "prod-04", "date": "2026-01-18" },
+    { "supplierId": "sup-05", "productId": "prod-05", "date": "2026-01-08" },
+    { "supplierId": "sup-04", "productId": "prod-06", "date": "2026-01-20" },
+    { "supplierId": "sup-03", "productId": "prod-06", "date": "2026-01-20" },
+    { "supplierId": "sup-06", "productId": "prod-07", "date": "2026-01-14" },
+    { "supplierId": "sup-02", "productId": "prod-07", "date": "2026-01-14" },
+    { "supplierId": "sup-01", "productId": "prod-08", "date": "2026-01-16" },
+    { "supplierId": "sup-03", "productId": "prod-09", "date": "2026-01-11" },
+    { "supplierId": "sup-02", "productId": "prod-09", "date": "2026-01-11" }
+  ],
+  "distributedTo": [
+    { "productId": "prod-01", "retailerId": "ret-01" },
+    { "productId": "prod-01", "retailerId": "ret-03" },
+    { "productId": "prod-02", "retailerId": "ret-02" },
+    { "productId": "prod-02", "retailerId": "ret-03" },
+    { "productId": "prod-03", "retailerId": "ret-02" },
+    { "productId": "prod-03", "retailerId": "ret-04" },
+    { "productId": "prod-04", "retailerId": "ret-01" },
+    { "productId": "prod-04", "retailerId": "ret-03" },
+    { "productId": "prod-05", "retailerId": "ret-04" },
+    { "productId": "prod-05", "retailerId": "ret-05" },
+    { "productId": "prod-06", "retailerId": "ret-01" },
+    { "productId": "prod-06", "retailerId": "ret-05" },
+    { "productId": "prod-07", "retailerId": "ret-02" },
+    { "productId": "prod-07", "retailerId": "ret-03" },
+    { "productId": "prod-08", "retailerId": "ret-03" },
+    { "productId": "prod-08", "retailerId": "ret-04" },
+    { "productId": "prod-09", "retailerId": "ret-02" },
+    { "productId": "prod-09", "retailerId": "ret-05" }
+  ],
+  "recalls": [
+    { "id": "recall-01", "farmId": "farm-01", "reason": "Suspected Listeria contamination in fall apple harvest", "date": "2026-02-03" }
+  ]
+}

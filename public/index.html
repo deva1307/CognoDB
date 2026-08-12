@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TraceRoot — Supply Chain Traceability</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- Manifest strip: a signature ticker-style header, not a generic navbar -->
+    <header class="manifest-strip">
+      <div class="manifest-strip__brand">
+        <span class="manifest-strip__mark">◈</span>
+        <span class="manifest-strip__name">TraceRoot</span>
+        <span class="manifest-strip__tag">chain-of-custody, in cypher</span>
+      </div>
+      <div class="manifest-strip__status" id="db-status">
+        <span class="dot" id="db-status-dot"></span>
+        <span id="db-status-text">checking database…</span>
+      </div>
+    </header>
+
+    <div class="layout">
+
+      <nav class="railnav" aria-label="Primary">
+        <button class="railnav__item is-active" data-view="dashboard">
+          <span class="railnav__num">01</span> Overview
+        </button>
+        <button class="railnav__item" data-view="trace">
+          <span class="railnav__num">02</span> Trace a product
+        </button>
+        <button class="railnav__item" data-view="recall">
+          <span class="railnav__num">03</span> Recall simulator
+        </button>
+        <div class="railnav__spacer"></div>
+        <div class="railnav__note">
+          Every screen here runs a live openCypher query against CognoDB —
+          nothing is precomputed.
+        </div>
+      </nav>
+
+      <main class="content">
+
+        <!-- ===================== DASHBOARD ===================== -->
+        <section class="view" id="view-dashboard" data-view-panel>
+          <div class="view-head">
+            <h1>The ledger, at a glance</h1>
+            <p class="view-sub">Farms, ingredients, suppliers, products and retailers currently tracked in the graph.</p>
+          </div>
+
+          <div class="tiles" id="overview-tiles">
+            <!-- populated by app.js -->
+          </div>
+
+          <div class="panel">
+            <div class="panel__head">
+              <h2>Open recall events</h2>
+              <span class="panel__hint">Click one to jump straight to its impact trace</span>
+            </div>
+            <div id="recall-list" class="recall-list">
+              <div class="empty-state">Loading recall events…</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== TRACE (upstream) ===================== -->
+        <section class="view" id="view-trace" data-view-panel hidden>
+          <div class="view-head">
+            <h1>Trace a product upstream</h1>
+            <p class="view-sub">Pick a finished product and follow the chain back to the farms it came from — three hops, one query.</p>
+          </div>
+
+          <div class="panel">
+            <div class="search-row">
+              <select id="product-select" class="select">
+                <option value="">Select a product…</option>
+              </select>
+            </div>
+            <div id="trace-result" class="trace-result">
+              <div class="empty-state">Choose a product above to trace its origin.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ===================== RECALL SIMULATOR (downstream) ===================== -->
+        <section class="view" id="view-recall" data-view-panel hidden>
+          <div class="view-head">
+            <h1>Simulate a recall</h1>
+            <p class="view-sub">Pick a farm and see every retailer, product, supplier and ingredient downstream — four hops, one query.</p>
+          </div>
+
+          <div class="panel">
+            <div class="search-row">
+              <select id="farm-select" class="select">
+                <option value="">Select a farm…</option>
+              </select>
+            </div>
+            <div id="recall-result" class="recall-result">
+              <div class="empty-state">Choose a farm above to simulate its downstream impact.</div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
